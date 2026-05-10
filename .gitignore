@@ -1,0 +1,198 @@
+# NeuroPort / Visual Studio MFC C++ repository
+# Keep source files, project files, resources, headers, docs, and import libraries.
+# Exclude local IDE state, build artifacts, generated binaries, logs, and recorded data.
+
+# -----------------------------
+# OS / editor noise
+# -----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*~
+
+# -----------------------------
+# Visual Studio local state
+# -----------------------------
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.VC.opendb
+*.opendb
+*.db-shm
+*.db-wal
+ipch/
+*.ipch
+*.tlog
+*.lastbuildstate
+*.log
+*.recipe
+
+# -----------------------------
+# Visual Studio / MSVC build outputs
+# -----------------------------
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Dd]ebug/
+[Dd]ebug_*/
+[Rr]elease/
+[Rr]elease_*/
+[Ww]in32/[Dd]ebug/
+[Ww]in32/[Rr]elease/
+x86/[Dd]ebug/
+x86/[Rr]elease/
+x64/[Dd]ebug/
+x64/[Rr]elease/
+[Aa][Rr][Mm]/[Dd]ebug/
+[Aa][Rr][Mm]/[Rr]elease/
+[Aa][Rr][Mm]64/[Dd]ebug/
+[Aa][Rr][Mm]64/[Rr]elease/
+
+*.obj
+*.iobj
+*.pdb
+*.ipdb
+*.ilk
+*.idb
+*.pch
+*.sbr
+*.bsc
+*.exp
+*.res
+*.rsp
+*.map
+*.tmp
+*.cache
+*.manifest
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# Generated binaries. Import .lib files are intentionally NOT ignored because
+# this repo contains vendor/import libs such as NI/NIDAQmx.lib.
+*.exe
+*.dll
+*.ocx
+*.sys
+*.com
+
+# -----------------------------
+# MFC / resource editor generated files
+# -----------------------------
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.plg
+*.opt
+*.clw
+**/RCa*
+
+# -----------------------------
+# Legacy Visual C++ generated backup/state files
+# -----------------------------
+*.vcxproj.user
+*.vcproj.*.user
+*.sln.old
+*.suo.old
+*.opt.old
+*.vcproj.*.old
+
+# -----------------------------
+# Test, runtime, and acquisition outputs
+# -----------------------------
+[Ll]ogs/
+[Ll]og/
+[Tt]emp/
+[Tt]mp/
+[Oo]utput/
+[Oo]utputs/
+[Rr]esults/
+[Rr]ecordings/
+[Dd]ata/
+[Dd]atasets/
+*.mega
+*.trla
+*.edf
+*.bdf
+*.mat
+*.npy
+*.npz
+*.csv.tmp
+
+# -----------------------------
+# Crash dumps / diagnostics
+# -----------------------------
+*.dmp
+*.mdmp
+*.wer
+
+# -----------------------------
+# Python / AI extension workspace, if added later
+# -----------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# -----------------------------
+# CMake / Ninja, if added later
+# -----------------------------
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+out/
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# -----------------------------
+# NuGet packages cache
+# -----------------------------
+packages/
+*.nupkg
+
+# -----------------------------
+# Large local artifacts that should be distributed outside Git
+# -----------------------------
+artifacts/
+vendor-bin/
+third_party_bin/
+external-bin/
+
+# -----------------------------
+# additional
+# -----------------------------
+*.ico
+*.sln
+*.vcxproj
+*.filters
+*.rc
+*.rc2
+*.pdf
+*.bmp
+*.csv
+*.XML
+*.txt
+*.xlsx
+*.docx

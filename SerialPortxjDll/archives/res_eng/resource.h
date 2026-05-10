@@ -1,0 +1,122 @@
+//{{NO_DEPENDENCIES}}
+// Microsoft Developer Studio generated include file.
+// Used by SerialPortxjDll.rc
+//
+#define IDI_ICON_SERIAL                 1002
+#define ID_BTN_SET_NEWTB                3500
+#define ID_BTN_GET_OLDTB                3501
+#define IDD_SP_SET_TIMEOUT              3502
+#define IDD_SP_COM_MODEM_STATE          3503
+#define IDD_SP_EVT_MASK                 3504
+#define IDD_SP_EVENT_WAIT_LOG           3505
+#define IDD_SP_SET_DLG                  3506
+#define IDD_SP_FLOWCONTROL              3507
+#define IDD_SP_COMMPROP                 3508
+#define IDC_STATIC_SPLOG                3509
+#define IDC_BTN_COMMUNICATE_STATE       3510
+#define IDC_EDIT_R_INTERVAL_T           3511
+#define IDC_BTN_COMMUNICATE_TIME        3512
+#define IDC_CHECK_CTS_HOLD              3513
+#define IDC_EDIT_R_TT_MULTIPLER         3514
+#define IDC_CHECK_DSR_HOLD              3515
+#define IDC_EDIT_R_TT_CONSTANT          3516
+#define IDC_CHECK_RLSD_HOLD             3517
+#define IDC_CHECK_XOFF_HOLD             3518
+#define IDC_EDIT_W_TT_MULTIPLER         3519
+#define IDC_RICHEDIT_SPINFO             3520
+#define IDC_CHECK_XOFF_SENT             3521
+#define IDC_EDIT_W_TT_CONSTANT          3522
+#define IDC_CHECK_EOF_SENT              3523
+#define IDC_EDIT_BUFF_IN                3524
+#define IDC_BTN_UPDATE                  3525
+#define IDC_CHECK_TX_WAIT               3526
+#define IDC_EDIT_BUFF_OUT               3527
+#define IDC_BTN_CLEAN_LOG               3528
+#define IDC_EDIT_INQUE                  3529
+#define IDC_BTN_FLOWCTL                 3530
+#define IDC_EDIT_OUTUE                  3531
+#define IDC_BTN_EVTMASK                 3532
+#define IDC_RICHEDIT_COMPRT             3533
+#define IDC_CHECK_CTS_ON                3534
+#define IDC_CK_CTS_CHANGE               3535
+#define IDC_BTN_COMPROP                 3536
+#define IDC_CHECK_DSR_ON                3537
+#define IDC_CK_DSR_CHANGE               3538
+#define IDC_BTN_RTS_CTS                 3539
+#define IDC_CHECK_RLSD_ON               3540
+#define IDC_CK_RLSD_CHANGES             3541
+#define IDC_BTN_DTR_DSR                 3542
+#define IDC_CHECK_RING_ON               3543
+#define IDC_CK_RING_INDICATOR           3544
+#define IDC_BTN_XONOFF                  3545
+#define IDC_CK_BREAK                    3546
+#define IDC_BTN_NONE                    3547
+#define IDC_RE_SPERR                    3548
+#define IDC_CK_ERROR                    3549
+#define IDC_BTN_EVTLOG                  3550
+#define IDC_CK_CHAR_RECEIVED            3551
+#define IDC_RE_WAITEVTLOG               3552
+#define IDC_BTN_SEND_CMD                3553
+#define IDC_CK_TXBUFF_EMPTY             3554
+#define IDC_RICHEDIT_RECEIVE_STRING     3555
+#define IDC_CK_EVT_CHAR_RECEIVED        3556
+#define IDC_BTN_SEND_FILE               3557
+#define IDC_CK_PRINT_ERR                3558
+#define IDC_BTN_STOP_SENDING            3559
+#define IDC_CK_FULL_80P                 3560
+#define IDC_BTN_RECEIVE_FILE            3561
+#define IDC_CK_EVT_1                    3562
+#define IDC_BTN_STOP_RECEIVE            3563
+#define IDC_CK_EVT_2                    3564
+#define IDC_EDIT_CMD                    3565
+#define ID_BTN_SET_EVT_MASK             3566
+#define ID_BTN_CLEAR                    3567
+#define ID_BTN_GET_EVT_MASK             3568
+#define IDC_STATIC_SPLOG2               3569
+#define IDC_BTN_COM_CLOSE               3570
+#define IDC_BTN_COM_OPEN                3571
+#define IDC_COMBO_PORT                  3572
+#define IDC_COMBO_BAUD                  3573
+#define IDC_COMBO_PARITY                3574
+#define IDC_COMBO_DATABITS              3575
+#define IDC_COMBO_STOPBITS              3576
+#define IDC_CHECK_HFC_CTS               3577
+#define IDC_CHECK_HFC_DSR               3578
+#define IDC_COMBO_HFC_DTR               3579
+#define IDC_CHECK_HFC_DSR_SENSITIVITY   3580
+#define IDC_CHECK_SFC_XON_OFF_OUT       3581
+#define IDC_EDIT_SFC_XON_LIMIT          3582
+#define IDC_CHECK_SFC_XON_OFF_IN        3583
+#define IDC_CHECK_SFC_SEND_XOFF         3584
+#define IDC_COMBO_HFC_RTS               3585
+#define IDC_EDIT_SFC_XOFF_LIMIT         3586
+#define IDC_EDIT_SFC_XON_CHAR           3587
+#define IDC_EDIT_SFC_XOFF_CHAR          3588
+#define IDC_TEST                        3589
+#define IDC_EDIT_TRIGGER                3590
+#define IDC_BTN_SENDCMD                 3591
+#define IDC_EDIT_TRIAL                  3592
+#define IDC_EDIT_ADDRESS                3593
+#define IDC_EDIT_INTERVAL               3594
+#define IDC_EDIT_STEP                   3595
+#define IDC_RADIO_PIN1                  3596
+#define IDC_RADIO_SPDATA                3597
+#define IDC_CK_TRIG_RUN                 3598
+#define IDC_RADIO_PIN2                  3599
+#define IDC_RADIO_PIN3                  3600
+#define IDC_RADIO_PULSE                 3601
+#define IDC_RADIO_TURN_PIN              3602
+#define IDC_RADIO_PIN_CLEAN             3603
+#define IDD_DLG_SERIAL_TRIGSET          3604
+#define IDC_RADIO_SPNUMBER              3604
+
+// Next default values for new objects
+// 
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        1003
+#define _APS_NEXT_COMMAND_VALUE         32771
+#define _APS_NEXT_CONTROL_VALUE         1033
+#define _APS_NEXT_SYMED_VALUE           1000
+#endif
+#endif

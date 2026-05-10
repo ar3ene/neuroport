@@ -1,0 +1,13 @@
+// Microsoft Developer Studio generated Help ID include file.
+// Used by SerialPortxjDll.rc
+//
+#define HIDC_CK_BREAK                   0x806903fb    // IDD_SP_EVT_MASK
+#define HIDC_CK_CHAR_RECEIVED           0x806903fd    // IDD_SP_EVT_MASK
+#define HIDC_CK_ERROR                   0x806903fc    // IDD_SP_EVT_MASK
+#define HIDC_CK_EVT_1                   0x80690402    // IDD_SP_EVT_MASK
+#define HIDC_CK_EVT_2                   0x80690403    // IDD_SP_EVT_MASK
+#define HIDC_CK_EVT_CHAR_RECEIVED       0x806903ff    // IDD_SP_EVT_MASK
+#define HIDC_CK_FULL_80P                0x80690401    // IDD_SP_EVT_MASK
+#define HIDC_CK_PRINT_ERR               0x80690400    // IDD_SP_EVT_MASK
+#define HIDC_CK_RING_INDICATOR          0x806903fa    // IDD_SP_EVT_MASK
+#define HIDC_CK_TXBUFF_EMPTY            0x806903fe    // IDD_SP_EVT_MASK

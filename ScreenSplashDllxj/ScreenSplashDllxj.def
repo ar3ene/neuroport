@@ -1,0 +1,7 @@
+; ScreenSplashDllxj.def : Declares the module parameters for the DLL.
+
+LIBRARY      "ScreenSplashDllxj"
+DESCRIPTION  'ScreenSplashDllxj Windows Dynamic Link Library'
+
+EXPORTS
+    ; Explicit exports can go here
